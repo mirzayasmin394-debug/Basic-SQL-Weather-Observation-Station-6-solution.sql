@@ -1,0 +1,1 @@
+# Basic-SQL-Weather-Observation-Station-6-solution.sql
